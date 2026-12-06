@@ -15,7 +15,7 @@ export const metadata = {
     images: ["https://ik.imagekit.io/mkhize/African%20Sun%20Assets/original/0002-Logo.png"]
   },
   icons: {
-    icon: [{ url: "/favicon.png", sizes: "80x79", type: "image/png" }],
+    icon: [{ url: "/favicon.png", type: "image/png" }],
     shortcut: "/favicon.png",
     apple: "/favicon.png"
   }
