@@ -664,3 +664,90 @@ h1 em,h2 em{font-style:normal;color:#d2bea0}
   .menu-toggle{width:40px;height:40px;flex-basis:40px}
 }
 body.mobile-menu-active{overflow:hidden}
+
+/* Mobile homepage hero: preserve the landscape image ratio and let content flow */
+@media(max-width:600px){
+  .hero.original-hero{
+    height:auto;
+    min-height:0;
+    max-height:none;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:flex-start;
+    padding-bottom:58px;
+    background-color:var(--forest);
+    background-size:100% auto;
+    background-position:center top;
+    background-repeat:no-repeat;
+  }
+  .hero.original-hero:before{
+    background:linear-gradient(180deg,rgba(13,27,22,.38) 0%,rgba(13,27,22,.7) 190px,var(--forest) 390px);
+  }
+  .hero.original-hero:after{
+    background:linear-gradient(180deg,transparent 0%,rgba(10,20,15,.12) 220px,transparent 390px);
+  }
+  .hero.original-hero .hero-topline{
+    top:22px;
+    left:7%;
+    right:7%;
+  }
+  .hero.original-hero .hero-content{
+    width:86%;
+    max-width:none;
+    margin:0 auto;
+    padding:88px 0 12px;
+  }
+  .hero.original-hero .hero-content .eyebrow{
+    margin-bottom:17px;
+    font-size:8px;
+  }
+  .hero.original-hero h1{
+    font-size:clamp(40px,10.5vw,54px);
+    line-height:1.08;
+  }
+  .hero.original-hero .hero-copy{
+    max-width:370px;
+    margin:16px 0 20px;
+    font-size:12px;
+    line-height:1.65;
+  }
+  .hero.original-hero .hero-content .button{
+    min-width:185px;
+    padding:13px 15px;
+  }
+  .hero.original-hero .hero-booking{
+    position:relative;
+    left:auto;
+    right:auto;
+    bottom:auto;
+    width:86%;
+    margin:24px auto 0;
+    display:flex;
+    flex-direction:column;
+  }
+  .hero.original-hero .hero-booking-fields{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .hero.original-hero .booking-field{
+    min-height:62px;
+    padding:10px 11px;
+  }
+  .hero.original-hero .hero-booking-submit{
+    min-height:49px;
+  }
+  .hero.original-hero .hero-booking-note{
+    top:calc(100% + 7px);
+    left:0;
+    right:0;
+    text-align:left;
+    font-size:8px;
+  }
+  .hero.original-hero .hero-bottom{display:none}
+}
+@media(max-width:390px){
+  .hero.original-hero .hero-content{padding-top:82px}
+  .hero.original-hero .hero-copy{font-size:11.5px}
+  .hero.original-hero .hero-booking{margin-top:20px}
+  .hero.original-hero .booking-field{min-height:59px;padding:9px}
+}
